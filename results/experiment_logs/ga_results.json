@@ -1,0 +1,47 @@
+{
+    "algorithm": "Genetic Algorithm",
+    "best_config": {
+        "pop_size": 50,
+        "generations": 100,
+        "crossover_rate": 0.8,
+        "mutation_rate": 0.05,
+        "init": "smart",
+        "selection": "tournament",
+        "tourn_size": 5,
+        "crossover": "two_point",
+        "mutation": "gaussian",
+        "survivor": "mu_plus_lambda",
+        "diversity": "crowding",
+        "sigma": 0.05
+    },
+    "best_sse": 3.5832308915709143,
+    "mean_sse": 3.5835668174977595,
+    "std_sse": 0.0002064762651686877,
+    "metrics": {
+        "SSE": 3.583231,
+        "Silhouette Score": 0.559485,
+        "Davies-Bouldin Index": 0.567811
+    },
+    "centroids": [
+        [
+            0.3306916584024344,
+            0.49549384030774085
+        ],
+        [
+            0.5862295333364297,
+            0.8292447349527523
+        ],
+        [
+            0.08768667342325291,
+            0.7993253376692138
+        ],
+        [
+            0.6000616307557393,
+            0.16424468617645555
+        ],
+        [
+            0.0922307210836144,
+            0.2031185992821623
+        ]
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "algorithm": "K-Means",
+    "K": 5,
+    "best_sse": 3.583117905952559,
+    "mean_sse": 4.091109907881079,
+    "std_sse": 0.920862152535281,
+    "metrics": {
+        "SSE": 3.584755,
+        "Silhouette Score": 0.558627,
+        "Davies-Bouldin Index": 0.566853
+    }
+}
