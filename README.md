@@ -24,28 +24,6 @@ Source: https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutor
 
 ---
 
-## Project Structure
-Computational_Intelligence_Project/
-├── data/                        # Dataset
-├── notebooks/                   # One notebook per algorithm
-│   ├── 01_KMeans_Baseline.ipynb
-│   ├── 02_Genetic_Algorithm.ipynb
-│   ├── 03_Particle_Swarm_Optimization.ipynb
-│   ├── 04_Differential_Evolution.ipynb
-│   ├── 05_Harmony_Search.ipynb
-│   ├── 06_Ant_Colony_Optimization.ipynb
-│   ├── 07_Imperialist_Competitive_Algorithm.ipynb
-│   └── 08_Final_Comparison.ipynb
-├── results/
-│   ├── figures/                 # All plots and visualisations
-│   └── experiment_logs/         # JSON results and CSV summaries
-├── utils.py                     # Shared functions
-├── seeds.py                     # Fixed seeds for reproducibility
-├── app.py                       # Streamlit UI
-└── README.md
-
----
-
 ## How to Run
 
 **Install dependencies:**
